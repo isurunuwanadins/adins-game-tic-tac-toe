@@ -148,7 +148,7 @@ export default function TicTacToePage() {
   };
 
   return (
-    <div className="fixed inset-0 z-[90] w-screen h-screen overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
+    <div className="fixed inset-0 z-[90] w-full h-[100dvh] overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
       <header className="h-[52px] shrink-0 bg-white dark:bg-[#111827] border-b border-[#E5E7EB] dark:border-slate-800 px-3 sm:px-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
           <Link
@@ -308,7 +308,7 @@ export default function TicTacToePage() {
                       applyMove(i, board, xIsNext);
                     }}
                     disabled={Boolean(cell) || isFinished}
-                    className={`w-24 h-24 sm:w-28 sm:h-28 rounded-2xl border-2 text-4xl sm:text-5xl font-black flex items-center justify-center transition-all cursor-pointer ${
+                    className={`w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-2xl border-2 text-4xl sm:text-5xl font-black flex items-center justify-center transition-all cursor-pointer ${
                       isWinCell
                         ? 'bg-emerald-500/15 border-emerald-500 scale-105'
                         : 'bg-[#F8FAFC] dark:bg-slate-800/70 border-[#E5E7EB] dark:border-slate-700 hover:border-[#2563EB]'
